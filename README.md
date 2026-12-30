@@ -175,6 +175,7 @@ GUIs and web interfaces for interacting with local models.
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) - Frontend for chat/roleplay with local models
 - [LibreChat](https://github.com/danny-avila/LibreChat) - Multi-provider chat interface
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - RAG-focused interface with document upload
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - Free local-first AI companion web interface (single `ocean.html`, Veronica): chat is the one record, stars/pins keep source and original, automatic summarization, sparks/thoughts, Lucy's tape, temporal bridge; memories on your device, no account/subscription, bring your own local model endpoint. Source-available under CC BY-NC-ND 4.0, not open source (free-as-in-beer core, no paid tier required). Also [$5 pay-what-you-want on itch.io](https://eldridgefrost.itch.io/reveries); [GoFundMe, $10,000 goal](https://gofund.me/53cd59720). Sibling: [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) (Android, Hotline voice, time to first memory, same licence; [itch.io](https://eldridgefrost.itch.io/wiseguy)).
 
 ### Guides
 
